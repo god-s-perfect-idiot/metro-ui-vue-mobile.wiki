@@ -1,6 +1,6 @@
-Welcome to the metro-ui-vue-mobile wiki!
+### Welcome to the metro-ui-vue-mobile wiki!
 
-Planned Components: 
+## Planned Components: 
 - [ ] AppBar
 - [ ] App Title
 - [ ] Page system
@@ -8,3 +8,6 @@ Planned Components:
 - [ ] Dropdown Box
 - [ ] Toggle
 - [ ] Text boxes
+
+
+Note: Please Feel Free to add more components
